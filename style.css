@@ -1,0 +1,434 @@
+/* Базовые стили (оставлены без изменений) */
+:root {
+    --red-color: #e53935;
+    --dark-color: #333;
+    --light-gray: #f4f4f4;
+    --medium-gray: #ccc;
+    --text-color: #666;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: var(--dark-color);
+    line-height: 1.6;
+    background-color: var(--light-gray);
+}
+
+.container {
+
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+
+/* Кнопки и Стили секций (оставлены без изменений) */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border: none;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.btn-red {
+    background: var(--red-color);
+    color: #fff;
+    border: 2px solid var(--red-color);
+}
+
+.btn-red:hover {
+    background: #c62828;
+}
+
+.btn-red-outline {
+    background: transparent;
+    color: var(--red-color);
+    border: 1px solid var(--red-color);
+    padding: 8px 15px;
+}
+
+.btn-red-outline:hover {
+    background: var(--red-color);
+    color: #fff;
+}
+
+.btn-white-outline {
+    background: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+    padding: 12px 25px;
+}
+
+.btn-white-outline:hover {
+    background: #fff;
+    color: var(--red-color);
+}
+
+/* Шапка и Навигация */
+.header {
+    background: #fff;
+    border-bottom: 1px solid var(--medium-gray);
+    padding: 15px 0;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    /* Добавлено для адаптивности */
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--dark-color);
+}
+
+.logo img {
+    max-width: 80px;
+
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-nav ul li a {
+    color: var(--dark-color);
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.main-nav ul li a:hover {
+    color: var(--red-color);
+}
+
+/* Главный Баннер (Hero) */
+.container-hero {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    background: url('./img/Gemini_Generated_Image_55tgf555tgf555tg.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 70%;
+
+}
+
+.hero-banner {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+}
+
+.hero-content {
+    color: #fff;
+    max-width: 500px;
+    padding: 40px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    font-weight: 400;
+}
+
+/* Преимущества */
+.advantages {
+    background: #fff;
+    padding: 30px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.advantages-list {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    flex-wrap: wrap;
+    /* Добавлено для адаптивности */
+}
+
+.advantage-item {
+    flex-basis: 20%;
+    padding: 10px;
+}
+
+.advantage-item i {
+    font-size: 30px;
+    color: var(--red-color);
+    margin-bottom: 10px;
+}
+
+.advantage-item p {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--dark-color);
+}
+
+/* Ассортимент */
+.products-assortment {
+    padding: 50px 0;
+    background: var(--light-gray);
+    text-align: center;
+}
+
+.products-assortment h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: var(--dark-color);
+    font-weight: 700;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.product-card {
+    background: #fff;
+    border: 1px solid var(--medium-gray);
+    padding-bottom: 15px;
+    text-align: center;
+    overflow: hidden;
+    transition: box-shadow 0.3s;
+}
+
+.product-card:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: var(--dark-color);
+}
+
+/* Нижняя информационная строка */
+.footer-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    color: var(--text-color);
+    padding: 20px 0;
+    border-top: 1px solid var(--medium-gray);
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.social-links {
+    margin-top: 10px;
+}
+
+.social-links a {
+    color: var(--text-color);
+    font-size: 20px;
+    margin-left: 15px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--red-color);
+}
+
+/* Красный подвал */
+.footer-red {
+    background: var(--red-color);
+    padding: 30px 0;
+    color: #fff;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    /* Добавлено для адаптивности */
+}
+
+.logo-footer span {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.logo-footer img {
+    width: 30px;
+    height: 30px;
+    margin-right: 5px;
+    background-color: #fff;
+}
+
+.payment-info p {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* ------------------------------------------------------------------ */
+/* 📱 МЕДИАЗАПРОСЫ ДЛЯ АДАПТИВНОСТИ */
+/* ------------------------------------------------------------------ */
+
+/* 1. Планшеты (Max-width: 768px) */
+@media (max-width: 768px) {
+
+    /* Шапка */
+    .top-bar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .main-nav {
+        order: 2;
+        /* Сдвигаем навигацию вниз */
+        margin: 15px 0;
+        width: 100%;
+    }
+
+    .main-nav ul {
+        flex-wrap: wrap;
+        /* Разрешаем пунктам меню переноситься */
+        justify-content: center;
+    }
+
+    .main-nav ul li a {
+        padding: 5px 10px;
+    }
+
+    .btn-red {
+        order: 1;
+        /* Кнопка сразу под логотипом */
+    }
+
+    /* Главный баннер */
+    .hero-content {
+        padding: 20px;
+        text-align: center;
+        max-width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    /* Преимущества */
+    .advantage-item {
+        flex-basis: 40%;
+        /* 2 элемента в ряд */
+        margin: 10px 0;
+    }
+
+    /* Ассортимент */
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 карточки в ряд */
+    }
+
+    /* Подвал */
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .logo-footer {
+        margin-bottom: 15px;
+    }
+
+    .payment-info {
+        margin-bottom: 15px;
+    }
+
+    .footer-info {
+        flex-direction: column;
+
+    }
+
+}
+
+/* 2. Смартфоны (Max-width: 480px) */
+@media (max-width: 480px) {
+
+    /* Шапка */
+    .main-nav ul {
+        flex-direction: column;
+        /* Пункты меню в столбец */
+    }
+
+    .main-nav ul li a {
+        border-bottom: 1px solid var(--medium-gray);
+    }
+
+    /* Главный баннер */
+    .hero-banner {
+        min-height: 300px;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    /* Преимущества */
+    .advantage-item {
+        flex-basis: 80%;
+        /* 1 элемент в ряд */
+        max-width: 250px;
+        margin: 15px auto;
+        padding: 20px;
+        border: 1px solid var(--medium-gray);
+        border-radius: 5px;
+    }
+
+    /* Ассортимент */
+    .product-grid {
+        grid-template-columns: 1fr;
+        /* 1 карточка в ряд */
+    }
+
+    .products-assortment h2 {
+        font-size: 24px;
+    }
+
+    /* Подвал */
+    .btn-white-outline {
+        width: 80%;
+        text-align: center;
+    }
+}
